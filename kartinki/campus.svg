@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="460" viewBox="0 0 640 460" role="img" aria-labelledby="t d">
+  <title id="t">Головний корпус університету</title>
+  <desc id="d">Ілюстрація будівлі з колонами та годинником на тлі світанку</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd9a8"/>
+      <stop offset="1" stop-color="#fff3df"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="460" rx="28" fill="url(#sky)"/>
+  <circle cx="500" cy="130" r="64" fill="#f2683c"/>
+  <circle cx="500" cy="130" r="90" fill="#f2683c" opacity=".18"/>
+  <path d="M0 360h640v100H0z" fill="#2f7a5f"/>
+  <path d="M0 380h640v80H0z" fill="#0f4c45"/>
+  <rect x="120" y="190" width="400" height="180" fill="#fffaf0" stroke="#0f3a35" stroke-width="6"/>
+  <path d="M100 190 320 90 540 190z" fill="#0f4c45"/>
+  <circle cx="320" cy="150" r="24" fill="#fffaf0" stroke="#0f3a35" stroke-width="5"/>
+  <path d="M320 150v-14M320 150l10 6" stroke="#0f3a35" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <g fill="#0f4c45">
+    <rect x="150" y="215" width="22" height="155"/>
+    <rect x="210" y="215" width="22" height="155"/>
+    <rect x="408" y="215" width="22" height="155"/>
+    <rect x="468" y="215" width="22" height="155"/>
+  </g>
+  <path d="M280 370v-90a40 40 0 0 1 80 0v90z" fill="#0f3a35"/>
+  <g fill="#f6b43c">
+    <rect x="248" y="230" width="28" height="36" rx="4"/>
+    <rect x="364" y="230" width="28" height="36" rx="4"/>
+  </g>
+  <path d="M250 370h140v14H250z" fill="#d9cfb8"/>
+  <g fill="#f2683c">
+    <circle cx="70" cy="380" r="9"/><circle cx="560" cy="392" r="9"/>
+  </g>
+  <rect x="66" y="388" width="8" height="40" fill="#0f3a35"/>
+  <rect x="556" y="400" width="8" height="36" fill="#0f3a35"/>
+</svg>
